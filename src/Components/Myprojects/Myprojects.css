@@ -1,0 +1,157 @@
+/* Project Section */
+#projects {
+  padding: 60px 0;
+}
+
+/* Section Title */
+#projects .section-title h2 {
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #8231d3;
+}
+
+#projects .section-title p {
+  color:white;
+  font-size: 16px;
+}
+
+/* Project Card */
+#projects .project-card {
+  background: #ffffff;
+  border-radius: 5px;
+  overflow: hidden;
+  transition: transform 0.5s ease-in-out, box-shadow 0.5s ease-in-out;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1) !important;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Card Hover */
+#projects .project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Project Image */
+#projects .project-image img {
+  width: 100%;
+  height: 220px;
+  /* object-fit: cover; */
+  transition: transform 0.5s ease;
+}
+
+#projects .project-card:hover .project-image img {
+  transform: scale(1.1);
+}
+
+/* Project Info */
+#projects .project-info {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Project Title */
+#projects .project-info h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #333333;
+  margin-bottom: 10px;
+}
+
+/* Project Description */
+#projects .project-info p {
+  color: #777777;
+  font-size: 14px;
+  margin-bottom: 15px;
+  flex-grow: 1;
+}
+
+/* Tags */
+#projects .project-tags .tag {
+  padding: 5px 12px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 500;
+  background-color: #e6f0ff;
+  color: #5d5d81;
+  margin-right: 6px;
+  margin-bottom: 6px;
+  display: inline-block;
+  user-select: none;
+}
+
+/* Project Links Container */
+#projects .project-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Shared Button Styles */
+#projects .project-links a {
+  position: relative;
+  padding: 8px 28px 8px 32px; /* smaller padding */
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 25px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.22s ease;
+  line-height: 1;
+  box-sizing: border-box;
+  min-width: auto; /* no forced width */
+}
+
+/* Fix Icon Alignment */
+#projects .project-links a i {
+  position: absolute;
+  left: 10px; /* closer to text */
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  line-height: 1;
+  margin: 0;
+}
+
+/* View Project Button (solid gradient) */
+#projects .project-links .live-link-btn {
+  color: #fff;
+  background: #0f041a;
+  border: none;
+}
+
+#projects .project-links .live-link-btn:hover {
+  background: #6d0fcb;
+  transform: translateY(-2px);
+}
+
+/* GitHub Button (outlined) */
+#projects .project-links .github-link-btn {
+  color: #6d0fcb;
+  background-color: transparent;
+  border: 1px solid #6d0fcb;
+}
+
+#projects .project-links .github-link-btn:hover {
+  background-color: #6d0fcb;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  #projects .project-image img {
+    height: 200px;
+  }
+}
+
+/* Project Section */
+#projects {
+  padding: 60px 0;
+}

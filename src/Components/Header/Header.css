@@ -1,0 +1,23 @@
+.headcolor{
+   background: #0f041a;
+background: linear-gradient(112deg, rgba(15, 4, 26, 0.97) 80%, rgba(90, 10, 140, 1) 100%);
+}
+.contactbtn{
+    background-color: #7156D6 !important;
+    border-color: #7156D6 !important;
+    color:white !important;
+    font-weight: 500 !important;
+}
+.name{
+    font-weight: 800;
+}
+.logo{
+    height:50px !important;
+    width: 50px !important;
+    margin-left:50px !important;
+}
+.common{
+    font-weight: 500 !important;
+    color:white !important;
+}
+

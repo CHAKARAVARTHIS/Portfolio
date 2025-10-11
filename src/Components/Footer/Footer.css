@@ -1,0 +1,116 @@
+.footer {
+    background: #0f041a;
+background: linear-gradient(112deg, rgba(15, 4, 26, 0.97) 80%, rgb(46, 5, 72) 100%);
+background-repeat: no-repeat;
+
+  padding: 10px 5px;
+  color: #f1f1f1;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.footer p {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  color: #c0c0c0;
+}
+
+.footer-name {
+  color: #8a08ee;
+  font-weight: 700;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 25px; /* Added margin to the top of the icons */
+  margin-bottom: 25px; /* Added margin below the icons */
+}
+
+.footer-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  width: 48px;
+  border-radius: 50%;
+  background: #8231d3;
+  color: #ffffff;
+  font-size: 20px;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+.footer-links a:hover {
+  transform: translateY(-6px) scale(1.15);
+  box-shadow: 0 10px 25px rgba(108, 99, 255, 0.5);
+  z-index: 2;
+}
+
+.footer-links a:active {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(108, 99, 255, 0.3);
+}
+
+/* Subtle pulse glow on hover */
+.footer-links a:hover::after {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: -8px;
+  right: -8px;
+  bottom: -8px;
+  border-radius: 50%;
+  background: #9810f2;
+  animation: pulseGlow 1.2s infinite ease-in-out;
+  z-index: -1;
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    transform: scale(0.9);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0;
+  }
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .footer p {
+    font-size: 0.85rem;
+  }
+  .footer-links a {
+    height: 42px;
+    width: 42px;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 25px 15px;
+  }
+  .footer p {
+    font-size: 0.75rem;
+  }
+  .footer-links a {
+    height: 38px;
+    width: 38px;
+    font-size: 16px;
+  }
+}
